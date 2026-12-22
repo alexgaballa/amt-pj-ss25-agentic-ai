@@ -18,3 +18,7 @@ env/
 *.egg-info/
 dist/
 build/
+
+# Local logs and generated files
+*.log
+.chainlit/translations/
